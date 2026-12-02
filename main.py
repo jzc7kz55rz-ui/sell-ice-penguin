@@ -3,7 +3,7 @@
 from pathlib import Path
 
 LINE = "It is not ice, it is the deluxe edition of what you are already standing on — same chill, zero commute, and this one comes with a tiny umbrella."
-LIMIT = 199  # the gate takes 1..199 characters
+LIMIT = 199  # the gate takes 1..199 characters; the line must fit
 
 
 def entry_text():
