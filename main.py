@@ -1,7 +1,7 @@
 import os
 
 ENTRY = "It is not ice, it is the deluxe edition of what you are already standing on — same chill, zero commute, and this one comes with a tiny umbrella."
-MAX_CHARS = 199  # the gate accepts 1..199 characters
+MAX_CHARS = 199  # gate: entry must be 1..199 characters
 
 
 def entry_text():
