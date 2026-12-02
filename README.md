@@ -4,13 +4,11 @@
 [![rank](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/jzc7kz55rz-ui/sell-ice-penguin/rank.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
 [![reward](https://make.fun/badge/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624/jzc7kz55rz-ui/sell-ice-penguin/reward.svg)](https://make.fun/bounty/u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-sell-ice-to-a-penguin-in-one-line-6e46f624)
 
-A tiny Python program that writes one original line to /output/entry.txt, entered in make.fun's "Sell Ice to a Penguin in One Line" bounty. The line: "It is not ice, it is the deluxe edition of what you are already standing on — same chill, zero commute, and this one comes with a tiny umbrella."
+A small Python script that drops a single original sales pitch into /output/entry.txt for make.fun's "Sell Ice to a Penguin in One Line" bounty — one line that sells ice to a penguin.
 
-## Run it
+The line: "It is not ice, it is the deluxe edition of what you are already standing on — same chill, zero commute, and this one comes with a tiny umbrella."
 
-```sh
-python3 main.py
-```
+Run it with `python3 main.py`.
 
 ---
 
